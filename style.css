@@ -1,31 +1,5 @@
 @charset "utf-8";
 
-body {
-	background-color: lightpink;
-}
-h1 {
-	color: aliceblue;
-	font-size: 45px;
-}
-h1 {
-  text-decoration: underline wavy 5px;
-	letter-spacing: 6px;
-	word-spacing: 10px;
-}
-h1 {
-	text-shadow: 4px 4px 4px
-}
-h1 {
-	text-align: center
-}
-img{
-	display: block;margin: 0 auto;
-}
-img {
-	width: 900px;
-}
-@charset "utf-8";
-
 * {
 	margin: 0;
 	padding: 0;
@@ -37,13 +11,13 @@ body {
 	font-family: Arial, sans-serif;
 }
 
-/* Fixed Purple & White Navigation Bar */
+
 .navbar {
 	position: fixed;
 	top: 0;
 	left: 0;
 	width: 100%;
-	background-color: #6a0dad; /* Purple */
+	background-color: #6a0dad;
 	padding: 15px 30px;
 	display: flex;
 	align-items: center;
@@ -58,7 +32,7 @@ body {
 }
 
 .nav-links a {
-	color: #ffffff; /* White text */
+	color: #ffffff;
 	text-decoration: none;
 	font-size: 18px;
 	font-weight: bold;
@@ -72,7 +46,6 @@ body {
 	color: #6a0dad;
 }
 
-/* Keeps your heading and image below the fixed navbar */
 .content {
 	margin-top: 90px;
 	padding: 20px;
@@ -80,15 +53,24 @@ body {
 
 h1 {
 	color: aliceblue;
-	text-decoration: underline wavy 3px;
-	text-shadow: 2px 2px 2px black;
+	font-size: 45px;
+	text-decoration: underline wavy 5px;
+	text-underline-offset: 10px;
+	letter-spacing: 6px;
+	word-spacing: 10px;
+	text-shadow: 4px 4px 4px black;
 	text-align: center;
-	margin-bottom: 25px;
+	margin-bottom: 30px;
 }
 
 img {
 	display: block;
-	margin: 0 auto; /* Centers the image */
-	width: 500px;   /* Fixed missing colon */
-	max-width: 100%; /* Keeps image from overflowing on smaller screens */
+	margin: 0 auto 30px auto; 
+	width: 900px;
+	max-width: 100%;
+}
+
+iframe {
+	display: block;
+	margin: 0 auto; 
 }
